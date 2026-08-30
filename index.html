@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="A real-time weather dashboard using the Open-Meteo REST API."
+    >
+
+    <meta
+        name="author"
+        content="Kunal Agarwal"
+    >
+
+    <title>WeatherNow | Weather Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+</head>
+
+<body>
+
+    <main class="app">
+
+        <header class="header">
+
+            <div>
+                <p class="eyebrow">REST API PROJECT</p>
+
+                <h1>WeatherNow</h1>
+
+                <p class="subtitle">
+                    Check current weather conditions for any city.
+                </p>
+            </div>
+
+        </header>
+
+
+        <section class="search-section">
+
+            <form id="weather-form">
+
+                <label
+                    for="city-input"
+                    class="sr-only"
+                >
+                    Enter city name
+                </label>
+
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Enter city name..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button
+                    type="submit"
+                    id="search-button"
+                >
+                    Search
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <div
+            id="message"
+            class="message"
+            role="status"
+            aria-live="polite"
+        ></div>
+
+
+        <section
+            id="weather-card"
+            class="weather-card"
+            hidden
+        >
+
+            <div class="location">
+
+                <div>
+
+                    <p class="location-label">
+                        CURRENT WEATHER
+                    </p>
+
+                    <h2 id="city-name">--</h2>
+
+                    <p id="country-name">
+                        --
+                    </p>
+
+                </div>
+
+                <div class="weather-icon" id="weather-icon">
+                    ☀️
+                </div>
+
+            </div>
+
+
+            <div class="main-weather">
+
+                <div class="temperature">
+
+                    <span id="temperature">
+                        --
+                    </span>
+
+                    <span class="degree">
+                        °C
+                    </span>
+
+                </div>
+
+                <p id="weather-description">
+                    --
+                </p>
+
+            </div>
+
+
+            <div class="weather-details">
+
+                <article class="detail-card">
+
+                    <span class="detail-icon">
+                        💧
+                    </span>
+
+                    <div>
+                        <p>Humidity</p>
+
+                        <strong>
+                            <span id="humidity">--</span>%
+                        </strong>
+                    </div>
+
+                </article>
+
+
+                <article class="detail-card">
+
+                    <span class="detail-icon">
+                        💨
+                    </span>
+
+                    <div>
+                        <p>Wind Speed</p>
+
+                        <strong>
+                            <span id="wind-speed">--</span>
+                            km/h
+                        </strong>
+                    </div>
+
+                </article>
+
+
+                <article class="detail-card">
+
+                    <span class="detail-icon">
+                        🌡️
+                    </span>
+
+                    <div>
+                        <p>Feels Like</p>
+
+                        <strong>
+                            <span id="feels-like">--</span>°C
+                        </strong>
+                    </div>
+
+                </article>
+
+
+                <article class="detail-card">
+
+                    <span class="detail-icon">
+                        ☁️
+                    </span>
+
+                    <div>
+                        <p>Cloud Cover</p>
+
+                        <strong>
+                            <span id="cloud-cover">--</span>%
+                        </strong>
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="updated">
+
+                Last updated:
+                <span id="updated-time">--</span>
+
+            </div>
+
+        </section>
+
+
+        <section
+            id="welcome"
+            class="welcome"
+        >
+
+            <div class="welcome-icon">
+                🌤️
+            </div>
+
+            <h2>Search for a city</h2>
+
+            <p>
+                Enter a city name above to see its
+                current weather conditions.
+            </p>
+
+        </section>
+
+
+        <footer class="footer">
+
+            <p>
+                Weather data provided by
+                <a
+                    href="https://open-meteo.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Open-Meteo
+                </a>
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
